@@ -1,5 +1,7 @@
 # posto-check
 
+
+**Site:** https://posto-check-br.vercel.app
 Preço do combustível ao lado do histórico de fiscalização e qualidade da ANP, por posto, e um estudo sobre postos muito abaixo da mediana de preço.
 
 For drivers in Brazil: pick a municipality and see each gas station's latest fuel price next to what ANP (the national fuel regulator) has published about it since 2019: inspection records and fuel-quality samples. Static site (vanilla JS) backed by a Python batch pipeline; no server, no paid API.
