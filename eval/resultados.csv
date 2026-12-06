@@ -1,0 +1,249 @@
+resultado,procedure,rows,stations,kind_assigned
+Não cumprir notificação,Auto de Infração,7615,6075,""
+Não possuir documentos necessários para outorga de autorização ou protocolo de renovação,Auto de Infração,3025,2710,""
+Ausência de instrumentos de análise,Auto de Infração,2450,2307,""
+Bomba Medidora - Aferição Irregular,Auto de Infração,1831,1727,short_volume
+Interdição por Bomba Medidora com Aferição Irregular,Auto de Interdição,1787,1692,short_volume
+Termodensímetro do EHC - Ausência ou em desacordo,Auto de Infração,1330,1238,""
+Instalações e Equipamentos - Em desacordo com a legislação aplicável,Auto de Infração,1255,1151,""
+Não dispor/Em desacordo - medida-padrão de 20 litros aferida,Auto de Infração,1185,1130,""
+Painel de Preços - Ausência/Em desacordo com a legislação,Auto de Infração,1067,1025,""
+Não atualizar os dados cadastrais na ANP,Auto de Infração,946,873,""
+Bandeira branca exibindo marca comercial de distribuidor,Auto de Infração,927,769,""
+LMC - Não apresentação / Apresentação em desacordo,Auto de Infração,892,797,""
+Interdição - Gasolina fora das especificações - percentual de Etanol,Auto de Interdição,888,734,bad_fuel
+Comercializar/Armazenar Gasolina fora das especificações - percentual de Etanol,Auto de Infração,838,695,bad_fuel
+Falta de Segurança das Instalações,Auto de Infração,793,753,""
+Amostra Prova de Óleo Diesel S 10 Reprovada - teor de biodiesel,Auto de Infração,710,610,bad_fuel
+Combustível/Lubrificante - Adquirir e/ou Comercializar sem Cobertura Fiscal,Auto de Infração,706,581,""
+Amostra Prova de Gasolina Reprovada - percentual de etanol,Auto de Infração,665,575,bad_fuel
+Combustível - Não identificar no equipamento medidor a origem,Auto de Infração,649,612,""
+Não realizar a drenagem do fundo do tanque destinado ao armazenamento de óleo diesel,Auto de Infração,623,587,""
+"Não manter/manter desatualizada no PR planta simplificada com tanq., bombas, interlig.",Auto de Infração,583,561,""
+Amostra Prova de Etanol Reprovada - Teor de metanol,Auto de Infração,516,367,bad_fuel
+Comercializar/Armazenar Etanol fora das especificações - Massa específica a 20ºC/ teor alcóolico ,Auto de Infração,511,458,bad_fuel
+Interdição - Etanol fora das especificações - Massa específica a 20°C,Auto de Interdição,485,442,bad_fuel
+Instalações e Equipamentos - Em desacordo com a legislação aplicável,Auto de Interdição,480,454,""
+Amostra Prova de Óleo Diesel S 10 Reprovada - ponto de fulgor mínimo,Auto de Infração,446,360,bad_fuel
+Comercializar combustível em vasilhames não certificados pelo INMETRO,Auto de Infração,445,438,""
+Amostra prova de Gasolina Reprovada - destilação,Auto de Infração,429,329,bad_fuel
+Não funcionar no horário mínimo estabelecido pela ANP,Auto de Infração,414,362,""
+Amostra Prova de Etanol Reprovada - Massa específica a 20°C/ teor alcóolico ,Auto de Infração,387,347,bad_fuel
+Amostra Prova de Etanol Reprovada - Condutividade elétrica,Auto de Infração,385,312,bad_fuel
+Lacre e/ou Faixa de Interdição ANP - Romper ou ocultar sem autorização da ANP,Auto de Infração,381,294,""
+Dificultar ação de fiscalização,Auto de Infração,372,313,""
+Produto apreendido - Gasolina,Auto de Apreensão,359,296,""
+Não possuir autorização da ANP para o exercício da atividade,Auto de Infração,358,298,""
+Produto apreendido - Óleo Lubrificante Acabado,Auto de Apreensão,354,342,""
+Interdição total - Falta de autorização da ANP para o exercício da atividade,Auto de Interdição,352,291,""
+Amostra Prova de Gasolina Reprovada - Teor de Metanol,Auto de Infração,334,250,bad_fuel
+Amostra prova de Óleo Diesel S 500 Reprovada - teor de biodiesel,Auto de Infração,326,291,bad_fuel
+Comercializar/Armazenar Óleo Lubrificante sem registro ANP,Auto de Infração,325,299,""
+Óleos e Graxas Lubrificantes - Rótulos em desacordo com a Legislação,Auto de Infração,293,281,""
+Produto apreendido - Etanol Hidratado Comum,Auto de Apreensão,292,235,""
+Não identificar/Em desacordo na bomba abastecedora o combustível/preço/prazo,Auto de Infração,259,250,""
+Amostra Prova de Óleo Diesel S 10 Reprovada - enxofre total máximo,Auto de Infração,244,193,bad_fuel
+Controle de Qualidade - Registro de Análise da Qualidade - Não apresentação / Incorreções,Auto de Infração,219,204,""
+Dar destinação a produto não permitida ou diversa da autorizada,Auto de Infração,200,186,""
+Amostra prova de Óleo Diesel S 500 Reprovada - ponto de fulgor mínimo,Auto de Infração,193,174,bad_fuel
+Combustível - Armazenamento fora de tanques subterrâneos,Auto de Infração,186,183,""
+Amostra prova de Gasolina Reprovada - presença de marcador/solvente,Auto de Infração,184,165,bad_fuel
+Combustível - Adquirir de Fontes Não-Autorizadas,Auto de Infração,183,159,""
+GNV - pressão de abastecimento acima da máxima permitida,Auto de Infração,179,167,""
+Produto apreendido - Óleo Diesel S 10,Auto de Apreensão,178,155,""
+Quadro e Placa informativa - Ausência / Em desacordo,Auto de Infração,160,157,""
+Amostra Prova de Óleo Diesel S 10 Reprovada - destilação,Auto de Infração,157,137,bad_fuel
+Não solicitar cancelamento de autorização em até 30 dias da desativação da instalação,Auto de Infração,153,148,""
+Interdição - Etanol fora das especificações - Teor de metanol,Auto de Interdição,140,123,bad_fuel
+Produto apreendido - Gasolina Aditivada,Auto de Apreensão,139,124,""
+"Não exibir, na identificação do combustível, os fornecedores (bandeirado adquirindo de terceiros)",Auto de Infração,136,131,""
+Não exibir marca comercial do distribuidor (optada pelo PR) de forma minimamente visível conforme legislação vigente,Auto de Infração,132,125,""
+GNV - Interdição por pressão de abastecimento acima da máxima permitida,Auto de Interdição,132,124,""
+Reinterdição total por remover Lacre e Faixa sem Autorização da ANP,Auto de Interdição,131,106,""
+Amostra Prova de Gasolina Reprovada - Enxofre,Auto de Infração,129,119,bad_fuel
+"Não contratar laboratório credenciado, no âmbito do PMQC, para realização das análises da qualidade",Auto de Infração,123,123,""
+"Não possuir adesivo com Razão Social, CNPJ e Endereço",Auto de Infração,122,121,""
+Amostra Prova de Etanol Reprovada - pH,Auto de Infração,119,115,bad_fuel
+Interdição por Falta de Segurança nas Instalações,Auto de Interdição,119,117,""
+Combustível - Comercializar sem Passar pela Bomba Medidora,Auto de Infração,118,113,""
+Amostra Prova de Etanol Reprovada - teor de etanol,Auto de Infração,117,111,bad_fuel
+Produto apreendido - Óleo Diesel S 500,Auto de Apreensão,115,108,""
+Utilizar dispositivos que possibilitem a alteração do volume comercializado,Auto de Infração,112,104,short_volume
+Adquirir produtos de fonte diferente da marca comercial exibida/vinculada,Auto de Infração,108,107,""
+Interdição - Etanol fora das especificações - teor de etanol,Auto de Interdição,103,102,bad_fuel
+Comercializar ou entregar combustível em local diverso do autorizado,Auto de Infração,102,99,""
+Não enviar informações relativas à movimentação/informações incorretas,Auto de Infração,102,85,""
+Adquirir combustível de congêneres,Auto de Infração,100,92,""
+Não apresentar Fichas de Informação de Segurança de Produtos Químicos - FISPQ,Auto de Infração,100,91,""
+Vender combustível para congêneres,Auto de Infração,100,79,""
+Interdição total - Dificultar ação de fiscalização,Auto de Interdição,97,77,""
+Interdição total - Portaria ANP 187/2013,Auto de Interdição,95,84,""
+Amostra Prova de Óleo Diesel S 10 Reprovada - aspecto,Auto de Infração,95,88,bad_fuel
+Amostra Prova de Gasolina Reprovada - aspecto,Auto de Infração,94,89,bad_fuel
+Interdição - Óleo Diesel S 10 fora das especificações - teor de biodiesel,Auto de Interdição,92,89,bad_fuel
+Não realizar análise da qualidade do combustível revendido quando solicitado,Auto de Infração,78,78,""
+Não disponibilizar amostra para análise de laboratório conveniado - PMQC,Auto de Infração,74,68,""
+Combustível Comum - Comercializado como Aditivado,Auto de Infração,62,61,""
+Não apresentação de certificado de Calibração ou Verificação,Auto de Infração,59,57,""
+Controle de Qualidade - Boletim de Conformidade - Não Disponível/Em desacordo,Auto de Infração,56,53,""
+Interdição - Óleo Diesel S 500 fora das especificações - teor de biodiesel,Auto de Interdição,54,51,bad_fuel
+Utilizar dispositivos que induzam a erro quanto à qualidade dos combustíveis,Auto de Infração,49,49,""
+Prestar informações inverídicas,Auto de Infração,45,44,""
+Interdição total - Não possuir docs. necessários para outorga de autorização/protocolo de renovação,Auto de Interdição,41,39,""
+Amostra Prova de Óleo Diesel S10 Reprovada - teor de água,Auto de Infração,40,38,bad_fuel
+Interdição total,Auto de Interdição,39,37,""
+Não cumprir medida cautelar aplicada pela ANP,Auto de Infração,39,39,""
+Amostra prova de Óleo Diesel S 500 Reprovada - aspecto,Auto de Infração,37,32,bad_fuel
+"Amostra Prova de Óleo Diesel S 10 Reprovada - água e sedimentos, máximo",Auto de Infração,36,34,bad_fuel
+Romper lacre em instalações que sofreram penalidade de suspensão das atividades,Auto de Infração,35,33,""
+Amostra prova de Óleo Diesel S 500 Reprovada - enxofre total máximo,Auto de Infração,33,25,bad_fuel
+Comercializar/Armazenar Diesel S10 fora das especificações – Teor de Biodiesel,Auto de Infração,33,33,bad_fuel
+Interdição por dar destinação não permitida ou diversa da autorizada ao produto,Auto de Interdição,33,33,""
+Clonagem,Auto de Infração,31,30,""
+Apresentar documentos falsificados exigidos na legislação aplicável,Auto de Infração,28,25,""
+Amostra Prova de Etanol Reprovada - Teor de hidrocarbonetos,Auto de Infração,27,26,bad_fuel
+Amostra Prova de Etanol Reprovada - aspecto,Auto de Infração,26,26,bad_fuel
+Comercializar/Armazenar Óleo Diesel S10 fora das especificações - cor,Auto de Infração,26,26,bad_fuel
+Amostra Prova de Óleo Diesel S500 Reprovada - teor de água,Auto de Infração,25,20,bad_fuel
+Amostra Prova de Lubrificante Reprovada - Viscosidade Cinemática,Auto de Infração,24,24,""
+Amostra Prova de Etanol Reprovada - Resíduo por evaporação,Auto de Infração,24,22,bad_fuel
+Não cumprir notificação - Infiel Depositário,Auto de Infração,23,22,""
+Amostra Prova de Lubrificante Reprovada - Aditivação Ausente/Insuficiente,Auto de Infração,22,22,""
+Comercializar/Armazenar Diesel S500 fora das especificações – Teor de Biodiesel,Auto de Infração,21,19,bad_fuel
+Comercializar óleo/graxa lubrificante em desacordo com as informações da embalagem,Auto de Infração,20,20,""
+Amostra Prova de Etanol Reprovada - cor,Auto de Infração,20,20,bad_fuel
+Comercializar/Armazenar Etanol fora das especificações - Cor,Auto de Infração,19,19,bad_fuel
+Interdição - Gasolina fora das especificações - Teor de Metanol,Auto de Interdição,19,19,bad_fuel
+Amostra Prova de Gasolina Reprovada - Massa específica a 20°C,Auto de Infração,18,16,bad_fuel
+Interdição - Óleo Diesel S 500 fora das especificações - ponto de fulgor mínimo,Auto de Interdição,18,17,bad_fuel
+Interdição - Óleo Diesel S 10 fora das especificações - ponto de fulgor mínimo,Auto de Interdição,17,16,bad_fuel
+Produto apreendido - Óleo Diesel Marítimo,Auto de Apreensão,17,17,""
+Amostra Prova de Óleo Diesel S 10 Reprovada - contaminação total,Auto de Infração,16,16,bad_fuel
+Amostra prova de Óleo Diesel S 500 Reprovada - cor,Auto de Infração,15,15,bad_fuel
+Não informar previamente alterações nas instalações (capacid.armazenamento),Auto de Infração,15,15,""
+Amostra Prova de Gasolina Reprovada - cor,Auto de Infração,14,14,bad_fuel
+Interdição - Etanol fora das especificações - cor,Auto de Interdição,14,14,bad_fuel
+Não apresentar documentos necessários às instalações pertencentes a grupos fechados,Auto de Infração,13,13,""
+Interdição por Adquirir e/ou Comercializar combustível sem comprovação da origem,Auto de Interdição,13,13,""
+Amostra Prova de Gasolina Premium Reprovada - percentual de etanol,Auto de Infração,12,12,bad_fuel
+Amostra Prova de Óleo Diesel Marítimo Reprovada,Auto de Infração,12,10,bad_fuel
+Amostra Prova de Gasolina Premium Reprovada - destilação,Auto de Infração,12,12,bad_fuel
+Interdição - Óleo Diesel S 10 fora das especificações - aspecto,Auto de Interdição,12,12,bad_fuel
+Amostra prova de Óleo Diesel S 500 Reprovada - destilação,Auto de Infração,11,10,bad_fuel
+Comercializar/Armazenar Gasolina fora das especificações - aspecto,Auto de Infração,11,10,bad_fuel
+Produto apreendido - GLP,Auto de Apreensão,11,11,""
+Interdição - Óleo Diesel S 10 fora das especificações - cor,Auto de Interdição,11,11,bad_fuel
+Interdição - Gasolina com presença de marcador,Auto de Interdição,10,10,""
+Comercializar/Armazenar Graxa Lubrificante sem registro ANP,Auto de Infração,10,9,""
+Misturar produto a combustível no tanque,Auto de Infração,10,10,""
+Comercializar/Armazenar Aditivos para lubrificantes sem registro ANP,Auto de Infração,9,9,""
+Amostra Prova de Gasolina Premium reprovada - presença de marcador/solvente,Auto de Infração,8,8,bad_fuel
+"Amostra prova de Óleo Diesel S 500 Reprovada - água e sedimentos, máximo",Auto de Infração,8,7,bad_fuel
+Comercializar/Armazenar Óleo Diesel S 500 fora das especificações - Cor,Auto de Infração,8,8,bad_fuel
+Comercializar/Armazenar Óleo Diesel S10 fora das especificações - massa específica a 20°C,Auto de Infração,8,8,bad_fuel
+Comercializar/Armazenar Gasolina fora das especificações - cor,Auto de Infração,8,8,bad_fuel
+Amostra Prova de Gasolina Premium Reprovada - Enxofre,Auto de Infração,7,7,bad_fuel
+Não enviar periodicamente à ANP informações sobre sua atividade - Delivery de Combustíveis,Auto de Infração,7,6,""
+Interdição - Gasolina fora das especificações - cor,Auto de Interdição,7,7,bad_fuel
+Interdição - Óleo Diesel S 500 fora das especificações - cor,Auto de Interdição,7,7,bad_fuel
+Não comprovação da destinação final de óleos lubrificantes usados/contaminados,Auto de Infração,7,7,""
+Amostra Prova de Óleo Diesel S 10 Reprovada - massa específica a 20°C,Auto de Infração,7,7,bad_fuel
+Não disponibilizar amostra para análise de laboratório conveniado - PML,Auto de Infração,7,7,""
+Preços abusivos MP1340/2026,Auto de Infração,6,6,""
+Interdição - Gasolina fora das especificações - aspecto,Auto de Interdição,6,6,bad_fuel
+"Amostra Prova de Óleo Diesel Marítimo Reprovada - Ponto de Fulgor, mínimo",Auto de Infração,6,6,bad_fuel
+Interdição - Óleo Diesel S 10 fora das especificações - massa específica a 20°C,Auto de Interdição,6,6,bad_fuel
+Operar instalação móvel/Local não autorizado,Auto de Infração,6,6,""
+Interdição - Óleo Diesel S 500 fora das especificações - aspecto,Auto de Interdição,6,6,bad_fuel
+Amostra Prova de Óleo Diesel Marítimo Reprovada - aspecto,Auto de Infração,6,6,bad_fuel
+Amostra Prova de Óleo Diesel S 10 Reprovada - cor,Auto de Infração,5,4,bad_fuel
+Amostra Prova de Etanol Reprovada - Material Não Volátil,Auto de Infração,5,5,bad_fuel
+Produto apreendido não identificado,Auto de Apreensão,5,5,""
+Produto apreendido - Etanol Hidratado Aditivado,Auto de Apreensão,5,5,""
+Interdição - Etanol fora das especificações - Condutividade elétrica,Auto de Interdição,5,5,bad_fuel
+Interdição - Óleo Diesel S 10 fora das especificações - enxofre total máximo,Auto de Interdição,5,5,bad_fuel
+"Interdição - Óleo Diesel S 500 fora das especificações - água e sedimentos, máximo",Auto de Interdição,4,4,bad_fuel
+Interdição por Determinação Judicial,Auto de Interdição,4,4,""
+Amostra Testemunha Óleo Diesel S10 fora das especificações - teor de biodiesel,Auto de Infração,4,4,bad_fuel
+Operar Ponto de Abastecimento sem a autorização da ANP,Auto de Infração,4,4,""
+Comercialização de produto em instalações com penalização de suspensão temporária,Auto de Infração,4,4,""
+Comercializar/Armazenar Etanol fora das especificações – Teor de Metanol,Auto de Infração,4,4,bad_fuel
+Interdição - Gasolina fora das especificações - destilação,Auto de Interdição,4,4,bad_fuel
+Interdição - Óleo Diesel S 500 fora das especificações - massa específica a 20ºC,Auto de Interdição,4,4,bad_fuel
+Produto apreendido - Gasolina de Aviação,Auto de Apreensão,4,4,""
+Produto apreendido - Óleo Diesel S 10 Aditivado,Auto de Apreensão,4,4,""
+"Amostra Prova de Lubrificante Reprovada - Viscosidade Dinâmica a Baixa Temperatura - CCS, Máx.",Auto de Infração,4,4,""
+Interdição - Etanol fora das especificações - Teor de hidrocarbonetos,Auto de Interdição,4,4,bad_fuel
+MMCA - Não apresentação / Apresentação em desacordo,Auto de Infração,3,3,""
+Interdição - Óleo Diesel S 10 fora das especificações - destilação,Auto de Interdição,3,3,bad_fuel
+Interdição - Comercializar Óleo Diesel marítimo fora das especificações,Auto de Interdição,3,3,bad_fuel
+Não comunicar imediatamente incidente à ANP,Auto de Infração,3,3,""
+Amostra prova de Óleo Diesel S 500 Reprovada - massa específica a 20ºC,Auto de Infração,3,3,bad_fuel
+Produto apreendido - Aditivo para Óleo Lubrificante,Auto de Apreensão,3,3,""
+Amostra Prova de Gasolina Premium Reprovada - Massa específica a 20°C,Auto de Infração,3,3,bad_fuel
+Amostra prova de Óleo Diesel S 500 Reprovada - contaminação total,Auto de Infração,3,3,bad_fuel
+"Interdição - Óleo Diesel S 10 fora das especificações - água e sedimentos, máximo",Auto de Interdição,3,3,bad_fuel
+Comercializar/Armazenar Óleo Diesel S 500 fora das especificações - massa específica a 20ºC,Auto de Infração,3,3,bad_fuel
+Vazamento de Tanque,Auto de Infração,3,3,""
+Combustível - Exercer atividade distinta da especificada para TRR,Auto de Infração,3,3,""
+Produto apreendido - Gasolina A,Auto de Apreensão,3,3,""
+Aditivo para combustível - Rótulos em desacordo com a Legislação,Auto de Infração,3,3,""
+Interdição - Etanol fora das especificações - pH,Auto de Interdição,2,2,bad_fuel
+Amostra Prova de Gasolina Premium Reprovada - Olefínicos,Auto de Infração,2,2,bad_fuel
+Produto apreendido - Óleo Lubrificante Usado ou Contaminado,Auto de Apreensão,2,2,""
+Amostra Prova de Lubrificante Reprovada - Viscosidade Dinâmica,Auto de Infração,2,2,""
+Amostra Prova de Gasolina Premium Reprovada - aspecto,Auto de Infração,2,2,bad_fuel
+Amostra Testemunha de Gasolina fora das especificações - Percentual de Etanol,Auto de Infração,2,2,bad_fuel
+Interdição - Gasolina fora das especificações - Massa específica a 20°C,Auto de Interdição,2,2,bad_fuel
+Amostra Testemunha Óleo Diesel S500 fora das especificações - teor de biodiesel,Auto de Infração,2,2,bad_fuel
+Interdição por Adquirir de Fontes Não Autorizadas,Auto de Interdição,2,2,""
+Comercializar combustível para AE não autorizado pela ANP,Auto de Infração,2,2,""
+Produto apreendido - Asfaltos - Produtos acabados e/ou insumos,Auto de Apreensão,2,2,""
+Não apresentar o número do registro do aditivo nas NF-e referentes a combustíveis aditivados,Auto de Infração,2,2,""
+Amostra prova de Óleo Diesel Não Rodoviário Reprovada - ponto de fulgor mÍnimo,Auto de Infração,2,2,bad_fuel
+Interdição - Óleo Diesel Não Rodoviário fora das especificações - aspecto,Auto de Interdição,2,2,bad_fuel
+"Refinaria - Não comunicar a ANP, anteced. 15 dias, parada p/ adequação ao mercado",Auto de Infração,2,2,""
+Óleos e Graxas Lubrificantes - Não enviar os dados de movimentação de produto,Auto de Infração,1,1,""
+Não apresentou no prazo comprovação do destino dado ao OLUC,Auto de Infração,1,1,""
+Comercializar GNV no atacado,Auto de Infração,1,1,""
+Falta de capacidade de armazenamento - PRComb,Auto de Infração,1,1,""
+Interdição - Etanol fora das especificações - aspecto,Auto de Interdição,1,1,bad_fuel
+Amostra testemunha de Óleo Diesel B S10 fora das especificações – Destilação,Auto de Infração,1,1,bad_fuel
+Amostra Prova de Lubrificante Reprovada - Índice de Viscosidade,Auto de Infração,1,1,""
+Amostra Prova de Lubrificante Reprovada - Presença de Óleo Vegetal,Auto de Infração,1,1,""
+Óleos e Graxas Lubrificantes - recipiente violável.,Auto de Infração,1,1,""
+GLP - Comercializar Recipiente Transportável - sem comprovar procedência,Auto de Infração,1,1,""
+Comercializar/Armazenar Gasolina fora das especificações – Teor de Metanol,Auto de Infração,1,1,bad_fuel
+Amostra Prova de Óleo Diesel Não Rodoviário Reprovada - teor de água,Auto de Infração,1,1,bad_fuel
+Produto apreendido - Biodiesel,Auto de Apreensão,1,1,""
+Operar instalação móvel/Local não autorizado,Auto de Interdição,1,1,""
+Comercializar/Armazenar Diesel Marítimo fora das especificações – Teor de Biodiesel,Auto de Infração,1,1,bad_fuel
+Amostra Testemunha Óleo Diesel S500 fora das especificações - ponto de fulgor mínimo,Auto de Infração,1,1,bad_fuel
+GLP - Balança não disponível / Em desacordo com a legislação,Auto de Infração,1,1,""
+Interdição - Gasolina fora das especificações - Olefínicos,Auto de Interdição,1,1,bad_fuel
+Interdição - Óleo Diesel S 10 fora das especificações - contaminação total,Auto de Interdição,1,1,bad_fuel
+Comercializar/Armazenar Óleo Diesel Não Rodoviário fora das especificações - Cor,Auto de Infração,1,1,bad_fuel
+Amostra prova de Óleo Diesel Não Rodoviário Reprovada - teor de biodiesel,Auto de Infração,1,1,bad_fuel
+Distribuidora - Comercializar combustível para PR que exibe marca comercial de outra distribuidora,Auto de Infração,1,1,""
+Efetuar o abastecimento de recipiente estacionário a granel,Auto de Infração,1,1,""
+Amostra Prova de Gasolina Premium reprovada - teor de metanol,Auto de Infração,1,1,bad_fuel
+Interdição - Óleo Diesel Não Rodoviário fora das especificações - cor,Auto de Interdição,1,1,bad_fuel
+Amostra prova de Óleo Diesel Não Rodoviário Reprovada - destilação,Auto de Infração,1,1,bad_fuel
+Produto apreendido - Graxa lubrificante,Auto de Apreensão,1,1,""
+Não utilizar/utilizar em desacordo lacres em caminhões-tanque,Auto de Infração,1,1,""
+Amostra prova de Óleo Diesel Não Rodoviário Reprovada - massa específica a 20º C,Auto de Infração,1,1,bad_fuel
+Interdição antecedente ao procedimento administrativo,Auto de Interdição,1,1,""
+Amostra Prova de Lubrificante Reprovada - Presença de Éster,Auto de Infração,1,1,""
+Produto apreendido - Óleo Lubrificante Básico,Auto de Apreensão,1,1,""
+Não comprovar Capital Social,Auto de Infração,1,1,""
+Produto apreendido - Gasolina Premium,Auto de Apreensão,1,1,""
+GLP - Comercializa Recip. Transp. cheio p/ empresa não autorizada p/ revenda,Auto de Infração,1,1,""
+Amostra Testemunha de Etanol fora das especificações - Massa Específica a 20ºC / TEOR ALCÓOLICO,Auto de Infração,1,1,bad_fuel
+Amostra prova de Óleo Diesel Não Rodoviário Reprovada - enxofre total máximo,Auto de Infração,1,1,bad_fuel
+Interdição total - Operar PA sem autorização da ANP,Auto de Interdição,1,1,""
+Amostra Testemunha de Gasolina fora das especificações - destilação,Auto de Infração,1,1,bad_fuel
+Interdição - Óleo Diesel Não Rodoviário fora das especificações - teor de biodiesel,Auto de Interdição,1,1,bad_fuel
+Adicionar aditivo a combustível automotivo sem autorização da ANP,Auto de Infração,1,1,""
+Amostra prova de Gasolina Reprovada - teor de benzeno,Auto de Infração,1,1,bad_fuel
+Amostra-testemunha em desacordo com a legislação,Auto de Infração,1,1,""
+Produto apreendido - Querosene de Aviação,Auto de Apreensão,1,1,""

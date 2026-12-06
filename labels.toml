@@ -1,0 +1,11 @@
+frozen = "2026-12-06"   # owner-approved; evaluate refuses to run while empty
+procedures = ["Auto de Infração", "Auto de Interdição", "Auto de Apreensão"]
+
+[patterns]    # case-insensitive regexes on Resultado
+bad_fuel = ["Amostra .*Reprovada", "fora das especifica[çc][õo]es"]
+short_volume = ["Bomba Medidora.*Aferição Irregular", "altera[çc][ãa]o do volume comercializado"]
+
+[product]     # regex on Resultado -> event product group (bad_fuel only)
+gasolina = "gasolina"
+etanol = "etanol"
+diesel = "diesel"

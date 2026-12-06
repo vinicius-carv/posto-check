@@ -1,0 +1,25 @@
+[project]
+name = "posto-check"
+version = "0.1.0"
+description = "Fuel price check over public ANP data"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx",
+    "polars",
+    "fastexcel",
+    "numpy",
+    "statsmodels",
+]
+
+[dependency-groups]
+dev = ["pytest", "xlsxwriter"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/posto_check"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

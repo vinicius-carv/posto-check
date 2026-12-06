@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como calculamos — Posto Check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Posto Check</a></header>
+<main>
+  <h1>Como calculamos</h1>
+  <h2>Fontes</h2>
+  <p>Preços: pesquisa semanal de preços de revenda da ANP. Fiscalizações: base de autos/boletins de fiscalização da ANP. Qualidade: Programa de Monitoramento da Qualidade dos Combustíveis (PMQC). Todos são dados abertos da ANP. No site, os preços são das últimas 4 semanas da pesquisa e o histórico de cada posto traz fiscalizações e análises PMQC desde 2019. No estudo abaixo usamos preços de 2023 e 2024, fiscalizações de 2019 a 2025 e análises PMQC de 2022 a 2025.</p>
+  <h2>O que conta como ocorrência</h2>
+  <p>Contamos como ocorrência uma análise PMQC com ensaio fora da especificação, ou um registro de fiscalização cujo resultado indica combustível fora do padrão ou bomba irregular. Mostramos os registros exatamente como a ANP os publicou.</p>
+  <h2>Como calculamos a diferença de preço</h2>
+  <p>Para cada combustível, município e semana, calculamos a mediana dos preços coletados. A diferença de um posto é (preço − mediana) ÷ mediana. Só calculamos quando há ao menos 5 postos na mesma semana; caso contrário, o preço aparece sem a comparação.</p>
+  <h2>O que os dados mostram</h2>
+  <p>Pergunta: postos com gasolina bem abaixo da mediana do município têm mais ocorrências de combustível fora do padrão ou bomba irregular <em>no ano seguinte</em>? Para cada posto, calculamos a média das diferenças semanais entre o preço da gasolina e a mediana do município ao longo de um ano (2024) e contamos as ocorrências no ano seguinte (2025). O selo no cartão usa só a semana mais recente; o estudo agrupou os postos pela diferença média ao longo de um ano inteiro. Repetimos com 2023 → 2024 para checar a estabilidade. Os critérios de ocorrência foram congelados em 06/12/2026, antes de rodarmos a análise: combustível fora do padrão inclui amostra reprovada e resultado “fora das especificações”; bomba irregular inclui bomba medidora com aferição irregular e alteração do volume comercializado. Pendências de documentação aparecem no cartão do posto, mas não contam como ocorrência.</p>
+  <p><strong>Resultado.</strong> Entre os postos fiscalizados ou analisados no ano seguinte, os que estavam 10% ou mais abaixo da mediana tiveram 5,7 vezes a taxa de ocorrências dos postos dentro de ±5% da mediana (21,2% contra 3,7%). Esse 5,7× é uma estimativa pontual: o intervalo de confiança de 95% vai de 2,95 a 8,89. Ele vem de um grupo pequeno, 66 postos, dos quais 14 tiveram ocorrência. Por isso o site mostra a frase de associação, e não um número por posto.</p>
+  <p><strong>O resultado vem só de São Paulo.</strong> Na janela principal, todos os postos do grupo 10% ou mais abaixo da mediana estão em municípios de SP (66 de 66 na versão b, em 35 municípios), e todas as 14 ocorrências também. Fora de SP não houve nenhum posto nesse grupo. Por isso a frase aparece só em municípios de SP; nos demais estados o site diz que não há dados suficientes.</p>
+  <table>
+<caption>Onde estão os postos 10% ou mais abaixo da mediana, por estado</caption>
+<thead><tr><th>Janela</th><th>Versão</th><th>Estado</th><th>Postos</th><th>Com ocorrência</th><th>Municípios</th></tr></thead>
+<tbody>
+<tr><td>2024 → 2025</td><td>(a)</td><td>SP</td><td>100</td><td>14</td><td>43</td></tr>
+<tr><td>2024 → 2025</td><td>(b)</td><td>SP</td><td>66</td><td>14</td><td>35</td></tr>
+<tr><td>2024 → 2025</td><td>(c)</td><td>SP</td><td>29</td><td>5</td><td>21</td></tr>
+<tr><td>2023 → 2024</td><td>(a)</td><td>SP</td><td>56</td><td>7</td><td>26</td></tr>
+<tr><td>2023 → 2024</td><td>(a)</td><td>GO</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>2023 → 2024</td><td>(b)</td><td>SP</td><td>38</td><td>7</td><td>19</td></tr>
+<tr><td>2023 → 2024</td><td>(b)</td><td>GO</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>2023 → 2024</td><td>(c)</td><td>SP</td><td>11</td><td>0</td><td>9</td></tr>
+<tr><td>2023 → 2024</td><td>(c)</td><td>GO</td><td>1</td><td>0</td><td>1</td></tr>
+</tbody>
+</table>
+  <p><strong>Isto é associação, não prova.</strong> A fiscalização da ANP é direcionada: ela não sorteia postos ao acaso. Ver um posto barato com ocorrência não significa que o preço baixo indique irregularidade naquele posto, e a maioria dos postos baratos não tem ocorrência registrada.</p>
+  <h3>Tabelas</h3>
+  <p>Razão = taxa de ocorrências do grupo dividida pela taxa do grupo de referência (±5% da mediana). Intervalo de confiança de 95% por reamostragem (bootstrap) dos postos; “—” quando o grupo não teve ocorrência. Versão (a): todos os postos avaliados, inclusive os que ninguém fiscalizou. Versão (b): só os postos que a ANP fiscalizou (qualquer tipo de visita) ou cujo combustível analisou no ano seguinte. Versão (c): só análises PMQC de gasolina, que não são ação de fiscalização.</p>
+  <table>
+<caption>Janela 2024 → 2025, (a) todos os postos avaliados</caption>
+<thead><tr><th>Preço vs. mediana</th><th>Postos</th><th>Com ocorrência</th><th>Taxa</th><th>Razão (IC 95%)</th></tr></thead>
+<tbody>
+<tr><td>10% ou mais abaixo</td><td>100</td><td>14</td><td>14,0%</td><td>7,5 (3,9–11,8)</td></tr>
+<tr><td>5% a 10% abaixo</td><td>386</td><td>33</td><td>8,5%</td><td>4,6 (3,1–6,4)</td></tr>
+<tr><td>dentro de ±5% (referência)</td><td>7924</td><td>147</td><td>1,9%</td><td>1,0</td></tr>
+<tr><td>mais de 5% acima</td><td>368</td><td>3</td><td>0,8%</td><td>0,4 (0,0–1,1)</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Janela 2024 → 2025, (b) só postos fiscalizados ou analisados no ano seguinte (versão exibida no site)</caption>
+<thead><tr><th>Preço vs. mediana</th><th>Postos</th><th>Com ocorrência</th><th>Taxa</th><th>Razão (IC 95%)</th></tr></thead>
+<tbody>
+<tr><td>10% ou mais abaixo</td><td>66</td><td>14</td><td>21,2%</td><td>5,7 (2,9–8,9)</td></tr>
+<tr><td>5% a 10% abaixo</td><td>222</td><td>33</td><td>14,9%</td><td>4,0 (2,7–5,5)</td></tr>
+<tr><td>dentro de ±5% (referência)</td><td>3978</td><td>147</td><td>3,7%</td><td>1,0</td></tr>
+<tr><td>mais de 5% acima</td><td>192</td><td>3</td><td>1,6%</td><td>0,4 (0,0–1,0)</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Janela 2024 → 2025, (c) só análises PMQC de gasolina</caption>
+<thead><tr><th>Preço vs. mediana</th><th>Postos</th><th>Com ocorrência</th><th>Taxa</th><th>Razão (IC 95%)</th></tr></thead>
+<tbody>
+<tr><td>10% ou mais abaixo</td><td>29</td><td>5</td><td>17,2%</td><td>6,8 (1,4–13,2)</td></tr>
+<tr><td>5% a 10% abaixo</td><td>150</td><td>16</td><td>10,7%</td><td>4,2 (2,4–6,8)</td></tr>
+<tr><td>dentro de ±5% (referência)</td><td>3212</td><td>81</td><td>2,5%</td><td>1,0</td></tr>
+<tr><td>mais de 5% acima</td><td>153</td><td>2</td><td>1,3%</td><td>0,5 (0,0–1,4)</td></tr>
+</tbody>
+</table>
+
+  <p>Na janela principal, a parcela de postos olhados pela ANP foi de 66,0% entre os 10% ou mais abaixo da mediana e de 50,2% no grupo de referência. Postos baratos são mais fiscalizados, o que pode inflar a versão (a).</p>
+  <table>
+<caption>Janela 2023 → 2024, (a) todos os postos avaliados</caption>
+<thead><tr><th>Preço vs. mediana</th><th>Postos</th><th>Com ocorrência</th><th>Taxa</th><th>Razão (IC 95%)</th></tr></thead>
+<tbody>
+<tr><td>10% ou mais abaixo</td><td>57</td><td>7</td><td>12,3%</td><td>8,4 (2,8–15,2)</td></tr>
+<tr><td>5% a 10% abaixo</td><td>321</td><td>17</td><td>5,3%</td><td>3,6 (2,0–5,8)</td></tr>
+<tr><td>dentro de ±5% (referência)</td><td>7217</td><td>105</td><td>1,5%</td><td>1,0</td></tr>
+<tr><td>mais de 5% acima</td><td>393</td><td>6</td><td>1,5%</td><td>1,0 (0,3–2,1)</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Janela 2023 → 2024, (b) só postos fiscalizados ou analisados no ano seguinte (versão exibida no site)</caption>
+<thead><tr><th>Preço vs. mediana</th><th>Postos</th><th>Com ocorrência</th><th>Taxa</th><th>Razão (IC 95%)</th></tr></thead>
+<tbody>
+<tr><td>10% ou mais abaixo</td><td>39</td><td>7</td><td>17,9%</td><td>7,1 (2,4–12,6)</td></tr>
+<tr><td>5% a 10% abaixo</td><td>195</td><td>17</td><td>8,7%</td><td>3,4 (1,9–5,4)</td></tr>
+<tr><td>dentro de ±5% (referência)</td><td>4138</td><td>105</td><td>2,5%</td><td>1,0</td></tr>
+<tr><td>mais de 5% acima</td><td>225</td><td>6</td><td>2,7%</td><td>1,1 (0,3–2,0)</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Janela 2023 → 2024, (c) só análises PMQC de gasolina</caption>
+<thead><tr><th>Preço vs. mediana</th><th>Postos</th><th>Com ocorrência</th><th>Taxa</th><th>Razão (IC 95%)</th></tr></thead>
+<tbody>
+<tr><td>10% ou mais abaixo</td><td>12</td><td>0</td><td>0,0%</td><td>0,0 (—)</td></tr>
+<tr><td>5% a 10% abaixo</td><td>108</td><td>6</td><td>5,6%</td><td>3,6 (1,0–7,1)</td></tr>
+<tr><td>dentro de ±5% (referência)</td><td>3368</td><td>52</td><td>1,5%</td><td>1,0</td></tr>
+<tr><td>mais de 5% acima</td><td>173</td><td>4</td><td>2,3%</td><td>1,5 (0,3–3,4)</td></tr>
+</tbody>
+</table>
+
+  <h3>Estabilidade e controles</h3>
+  <ul>
+    <li>Na janela 2023 → 2024, a razão do grupo 10% ou mais abaixo foi 7,1 na versão (b), com intervalo de 2,41 a 12,63 e 39 postos.</li>
+    <li><strong>A checagem só com PMQC (versão c) não confirmou o resultado na janela de estabilidade:</strong> nenhum dos 12 postos do grupo teve ocorrência (0 de 12). Na janela principal a versão (c) deu razão 6,8 (1,40–13,23), com 29 postos e 5 ocorrências, ainda menos postos que a (b).</li>
+    <li>Regressão logística (janela principal, versão b) com controle de estado, bandeira e número de produtos vendidos: razão de chances 4,8 (IC 95% 2,35–9,86), 4.458 postos. Com a versão (c): 3,9 (1,33–11,47).</li>
+    <li>Ter tido ocorrência antes de 2024 também prevê ocorrência depois (7,2% contra 3,9% na versão b). Com esse histórico incluído, a razão de chances do grupo mais barato foi 4,5 (2,16–9,21).</li>
+  </ul>
+  <h3>Regra para exibir o resultado no site</h3>
+  <p>Definimos antes da análise uma regra estrita: só mostramos a frase se (1) na janela principal o intervalo de 95% da razão ficar inteiramente acima de 1 na versão (b) ou (c); (2) na janela de estabilidade a razão ficar acima de 1 na mesma versão; e (3) a razão de chances da regressão com controles também ficar inteiramente acima de 1. A versão (a) nunca ativa a regra. Os três critérios foram atendidos pela versão (b), então a frase aparece no site. Também definimos que, se 90% ou mais dos postos do grupo mais barato estiverem em até 3 estados, a frase cita esses estados e só aparece neles; aqui, 100% estão em SP. A versão (c) não sustentou o resultado sozinha, e o grupo de postos muito baratos é pequeno; leia a frase com essa cautela.</p>
+  <h2>Limitações</h2>
+  <ul>
+    <li>Registros podem ter sido contestados ou resolvidos depois da publicação.</li>
+    <li>A ausência de registro não garante a qualidade do combustível; ela só indica que a ANP não publicou ocorrência.</li>
+    <li>Os preços vêm de uma pesquisa por amostragem e podem diferir do preço na bomba hoje.</li>
+    <li>Postos que mudaram de razão social ou CNPJ podem ter histórico incompleto.</li>
+    <li>A fiscalização é direcionada, não aleatória; o PMQC é amostral, e a maioria dos postos não tem análise em um ano.</li>
+    <li>A mediana é calculada por município e semana, só entre postos que aparecem na pesquisa de preços da ANP; postos fora da pesquisa não entram.</li>
+    <li>Os nomes dos postos vêm da ANP; removemos números de CPF que apareciam nos nomes, por privacidade.</li>
+  </ul>
+  <p><a href="index.html">Voltar</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posto Check — preço e histórico ANP dos postos</title>
+<meta name="description" content="Compare o preço do combustível nos postos do seu município ao lado do histórico de fiscalização e qualidade da ANP.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Posto Check</a></header>
+<main>
+  <h1>Preço e histórico ANP dos postos</h1>
+  <p class="lead">Veja o preço de cada posto ao lado dos registros públicos de fiscalização e de qualidade do combustível da ANP.</p>
+  <label for="q">Município</label>
+  <input id="q" type="search" placeholder="ex.: Campinas SP" autocomplete="off">
+  <p id="status" role="status" aria-live="polite" class="lead"></p>
+  <ul id="results" class="results"></ul>
+  <div id="filters" hidden>
+    <label for="product">Combustível</label>
+    <select id="product">
+      <option value="gasolina">Gasolina comum</option>
+      <option value="gasolina_aditivada">Gasolina aditivada</option>
+      <option value="etanol">Etanol</option>
+      <option value="diesel_s10">Diesel S10</option>
+      <option value="diesel_s500">Diesel S500</option>
+    </select>
+    <p id="finding" class="finding" hidden></p>
+    <p id="count" class="lead" role="status" aria-live="polite"></p>
+  </div>
+  <ul id="stations" class="stations"></ul>
+</main>
+<footer>
+  <p id="sources"></p>
+  <p>Dados da ANP (dados abertos). Registros podem ter sido contestados ou resolvidos.</p>
+  <p><a href="como-calculamos.html">Como calculamos</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

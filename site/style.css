@@ -1,0 +1,30 @@
+:root { --fg:#1a1a1a; --muted:#555; --bg:#fff; --line:#d6d6d6; --accent:#0b5cad; --event:#8a4b00; }
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.5 system-ui, sans-serif; color:var(--fg); background:var(--bg); }
+header, main, footer { max-width:720px; margin:0 auto; padding:12px 16px; }
+header { border-bottom:1px solid var(--line); }
+.brand { font-weight:700; color:var(--accent); text-decoration:none; }
+h1 { font-size:1.5rem; } h2 { font-size:1.15rem; margin-top:1.5rem; }
+.lead { color:var(--muted); }
+label { display:block; font-weight:600; margin-top:12px; }
+input, select { width:100%; font:inherit; padding:10px; border:1px solid #767676; border-radius:6px; }
+ul { list-style:none; padding:0; }
+.results .muni { width:100%; text-align:left; font:inherit; padding:12px; background:#fff; border:1px solid var(--line); margin-top:-1px; cursor:pointer; }
+.results .muni:hover, .results .muni[aria-selected="true"] { background:#e8f1fb; outline:2px solid var(--accent); }
+.card { border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:12px 0; }
+.card h3 { margin:0; font-size:1.05rem; }
+.addr, .highlight { margin:4px 0; color:var(--muted); font-size:.9rem; }
+.price { font-size:1.6rem; font-weight:700; margin:6px 0; }
+.price small { font-size:.8rem; font-weight:400; color:var(--muted); }
+.badge { display:inline-block; margin:2px 0; padding:2px 8px; border-radius:12px; background:#eef2f6; font-size:.85rem; cursor:help; }
+summary { cursor:pointer; color:var(--accent); padding:6px 0; }
+.record li { padding:6px 0 6px 10px; border-left:3px solid var(--line); margin:6px 0; font-size:.9rem; }
+.record li.event { border-left-color:var(--event); background:#fff6ea; }
+.tag { color:var(--event); font-size:.8rem; font-weight:600; }
+footer { color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); margin-top:24px; }
+a { color:var(--accent); }
+table { border-collapse:collapse; width:100%; font-size:.85rem; margin:12px 0; }
+caption { text-align:left; font-weight:600; padding:4px 0; }
+th, td { border:1px solid var(--line); padding:4px 6px; text-align:right; }
+th:first-child, td:first-child { text-align:left; }
+.finding { margin:8px 0; font-size:.9rem; }
