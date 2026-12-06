@@ -1,5 +1,5 @@
 import { search } from './search.js';
-import { badge, findingNote, highlight, brl, brDate, recordLine, RECORD_EMPTY, brandLabel, isBranded } from './card.js';
+import { badge, findingNote, highlight, brDate, recordLine, RECORD_EMPTY, brandLabel, isBranded } from './card.js';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, ...kids) => {
@@ -31,6 +31,7 @@ async function choose(m) {
     muni = await getJson(`data/m/${m.id}.json`);
     $('status').textContent = '';
     $('filters').hidden = false;
+    $('summary').hidden = false;
     renderStations();
   } catch {
     $('status').textContent = 'Não foi possível carregar os dados deste município.';
@@ -49,11 +50,15 @@ function card(s, product) {
   const p = s.prices[product];
   const b = badge(p.gap, meta.finding, muni.uf);
   return el('li', { className: 'card' },
-    el('h3', {}, s.name),
-    el('p', { className: 'addr' }, `${s.address} · ${brandLabel(s.bandeira)}`),
-    el('p', { className: 'price' }, brl(p.price), el('small', {}, ` pesquisa de ${brDate(p.date)}`)),
-    b ? el('p', { className: 'badge', title: b.tip, textContent: b.text }) : null,
-    el('p', { className: 'highlight' }, highlight(s.events)),
+    el('div', { className: 'info' },
+      el('h3', {}, s.name),
+      el('p', { className: 'addr' }, s.address),
+      el('span', { className: 'flag' }, brandLabel(s.bandeira)),
+      b ? el('span', { className: 'badge', title: b.tip, textContent: b.text }) : null,
+      el('p', { className: s.events.count ? 'highlight has-events' : 'highlight' }, highlight(s.events))),
+    el('p', { className: 'totem' },
+      el('span', { className: 'amount' }, el('span', {}, 'R$'), p.price.toFixed(2).replace('.', ',')),
+      el('small', {}, `pesquisa de ${brDate(p.date)}`)),
     el('details', {},
       el('summary', {}, 'Histórico ANP'),
       s.record.length ? el('ul', { className: 'record' }, ...s.record.map(recordItem)) : el('p', {}, RECORD_EMPTY)));

@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Posto Check — preço e histórico ANP dos postos</title>
 <meta name="description" content="Compare o preço do combustível nos postos do seu município ao lado do histórico de fiscalização e qualidade da ANP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="index.html">Posto Check</a></header>
+<header><div class="bar-inner"><a class="brand" href="index.html">Posto Check</a></div></header>
 <main>
-  <h1>Preço e histórico ANP dos postos</h1>
-  <p class="lead">Veja o preço de cada posto ao lado dos registros públicos de fiscalização e de qualidade do combustível da ANP.</p>
+  <h1>O preço de cada posto e o que a ANP encontrou nele</h1>
+  <p class="lead">Busque seu município para ver os preços da pesquisa da ANP ao lado das fiscalizações e análises de qualidade de cada posto desde 2019.</p>
+  <div class="search">
   <label for="q">Município</label>
   <input id="q" type="search" placeholder="ex.: Campinas SP" autocomplete="off">
   <p id="status" role="status" aria-live="polite" class="lead"></p>
@@ -26,6 +30,9 @@
       <option value="diesel_s500">Diesel S500</option>
     </select>
     <label class="check"><input type="checkbox" id="branded"> Somente postos com bandeira</label>
+  </div>
+  </div>
+  <div id="summary" hidden>
     <p id="finding" class="finding" hidden></p>
     <p id="count" class="lead" role="status" aria-live="polite"></p>
   </div>
