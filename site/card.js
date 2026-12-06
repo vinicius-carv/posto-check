@@ -38,3 +38,8 @@ export function recordLine(r) {
     detail: `${r.product}: ${r.ok ? 'dentro do padrão' : `fora do padrão em ${(r.failed || []).join(', ')}`}`,
   };
 }
+
+// ANP lists the distributor; drivers know the pump brand.
+const BRANDS = { VIBRA: 'Petrobras (Vibra)', RAIZEN: 'Shell (Raízen)', 'RAIZEN MIME': 'Shell (Raízen)', BRANCA: 'Sem bandeira' };
+export const brandLabel = (b) => BRANDS[b] ?? b;
+export const isBranded = (b) => Boolean(b) && b !== 'BRANCA';

@@ -1,5 +1,5 @@
 import { search } from './search.js';
-import { badge, findingNote, highlight, brl, brDate, recordLine, RECORD_EMPTY } from './card.js';
+import { badge, findingNote, highlight, brl, brDate, recordLine, RECORD_EMPTY, brandLabel, isBranded } from './card.js';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, ...kids) => {
@@ -50,7 +50,7 @@ function card(s, product) {
   const b = badge(p.gap, meta.finding, muni.uf);
   return el('li', { className: 'card' },
     el('h3', {}, s.name),
-    el('p', { className: 'addr' }, `${s.address} · ${s.bandeira}`),
+    el('p', { className: 'addr' }, `${s.address} · ${brandLabel(s.bandeira)}`),
     el('p', { className: 'price' }, brl(p.price), el('small', {}, ` pesquisa de ${brDate(p.date)}`)),
     b ? el('p', { className: 'badge', title: b.tip, textContent: b.text }) : null,
     el('p', { className: 'highlight' }, highlight(s.events)),
@@ -62,12 +62,13 @@ function card(s, product) {
 function renderStations() {
   if (!muni) return;
   const product = $('product').value;
-  const list = muni.stations.filter((s) => s.prices[product]).sort((a, b) => a.prices[product].price - b.prices[product].price);
+  const branded = $('branded').checked;
+  const list = muni.stations.filter((s) => s.prices[product] && (!branded || isBranded(s.bandeira))).sort((a, b) => a.prices[product].price - b.prices[product].price);
   $('stations').replaceChildren(...list.map((s) => card(s, product)));
   const note = findingNote(meta.finding, muni.uf);
   $('finding').hidden = !note;
   if (note) $('finding').replaceChildren(el('a', { href: 'como-calculamos.html', textContent: note }));
-  $('count').textContent = list.length ? `${list.length} postos em ${muni.municipio} — ${muni.uf}, do mais barato ao mais caro.` : 'Nenhum posto com preço deste combustível.';
+  $('count').textContent = list.length ? `${list.length} postos${branded ? ' com bandeira' : ''} em ${muni.municipio} — ${muni.uf}, do mais barato ao mais caro.` : `Nenhum posto${branded ? ' com bandeira' : ''} com preço deste combustível.`;
 }
 
 $('q').addEventListener('input', () => { sel = -1; matches = search($('q').value, idx); renderResults(); });
@@ -80,6 +81,7 @@ $('q').addEventListener('keydown', (e) => {
   e.preventDefault(); renderResults();
 });
 $('product').addEventListener('change', renderStations);
+$('branded').addEventListener('change', renderStations);
 
 const fmt = (iso) => (iso ? brDate(iso) : '—');
 Promise.all([getJson('data/municipios.json'), getJson('data/meta.json')]).then(([i, m]) => {

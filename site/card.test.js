@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { badge, findingNote, highlight, RECORD_EMPTY } from './card.js';
+import { badge, findingNote, highlight, RECORD_EMPTY, brandLabel, isBranded } from './card.js';
 
 test('badge null gap', () => assert.equal(badge(null, null), null));
 test('badge below', () => assert.equal(badge(-0.123, null).text, '12% abaixo da mediana do município'));
@@ -38,4 +38,19 @@ test('RECORD_EMPTY', () => assert.equal(RECORD_EMPTY, 'Sem registros da ANP desd
 test('copy guard', () => {
   for (const f of ['card.js', 'app.js', 'index.html', 'como-calculamos.html'])
     assert.doesNotMatch(readFileSync(new URL(f, import.meta.url), 'utf8'), /suspeit|fraude|arriscad|risco/i, f);
+});
+
+test('brandLabel maps distributors to pump brands', () => {
+  assert.equal(brandLabel('VIBRA'), 'Petrobras (Vibra)');
+  assert.equal(brandLabel('RAIZEN'), 'Shell (Raízen)');
+  assert.equal(brandLabel('RAIZEN MIME'), 'Shell (Raízen)');
+  assert.equal(brandLabel('BRANCA'), 'Sem bandeira');
+  assert.equal(brandLabel('IPIRANGA'), 'IPIRANGA');
+});
+
+test('isBranded', () => {
+  assert.equal(isBranded('BRANCA'), false);
+  assert.equal(isBranded(''), false);
+  assert.equal(isBranded('IPIRANGA'), true);
+  assert.equal(isBranded('SABBÁ'), true);
 });
