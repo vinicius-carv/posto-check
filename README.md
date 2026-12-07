@@ -1,6 +1,6 @@
 # posto-check
 
-**Site:** https://posto-check-br.vercel.app
+**Site:** https://posto.vinicius-carv.com.br
 
 Preço do combustível ao lado do histórico de fiscalização e qualidade da ANP, por posto, e um estudo sobre postos muito abaixo da mediana de preço.
 

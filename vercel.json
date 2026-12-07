@@ -3,5 +3,13 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": "site",
-  "cleanUrls": false
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "posto-check-br.vercel.app" }],
+      "destination": "https://posto.vinicius-carv.com.br/:path*",
+      "permanent": true
+    }
+  ]
 }
