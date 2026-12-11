@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://posto.vinicius-carv.com.br/sitemap.xml
