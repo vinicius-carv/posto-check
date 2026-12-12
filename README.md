@@ -6,7 +6,7 @@ Preço do combustível ao lado do histórico de fiscalização e qualidade da AN
 
 For drivers in Brazil: pick a municipality and see each gas station's latest fuel price next to what ANP (the national fuel regulator) has published about it since 2019: inspection records and fuel-quality samples. Static site (vanilla JS) backed by a Python batch pipeline; no server, no paid API.
 
-**Live demo:** not deployed yet.
+![Campinas – SP: stations from cheapest to most expensive, with ANP inspection and quality history](docs/screenshot.png)
 
 ## Data sources
 
